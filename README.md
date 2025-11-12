@@ -17,7 +17,8 @@ This dashboard analyzes 2024 sales data across product categories, colors, regio
 - Material Design layout inspiration
 
 ## Screenshot
-<img width="1278" height="719" alt="image" src="https://github.com/user-attachments/assets/f485ffb9-1425-479a-ba0d-d63b7981c03e" />
+<img width="1280" height="720" alt="Screenshot 2025-11-12 191631" src="https://github.com/user-attachments/assets/4bfdc27e-d026-429b-a066-407602f156ba" />
+
 
 
 ## Author
